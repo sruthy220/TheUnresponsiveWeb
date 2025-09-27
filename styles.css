@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: 900;
+    font-family: "Arimo", sans-serif;
+    /* font-family: product-sans; */
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    width: 100%;
+    height: 100vh;
+    background-color: orangered;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10vh;
+    padding: 0vw 10vw;
+    position: fixed;
+}
+
+a {
+    text-decoration: none;
+}
+
+.cntr-nav {
+    display: flex;
+    gap: 4vw;
+}
+
+nav a,
+i {
+    font-size: 1.5vw;
+    color: antiquewhite;
+}
+.logo {
+    width: 4vw;
+    margin-left: -6vw; 
+    margin-top: 15px;
+}
+.one {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(150deg, rgb(234, 180, 4), rgb(255, 77, 0));
+}
+
+#Fanta {
+    width: 45%;
+    z-index: 2;
+    position: absolute;
+    transition: all 0.5s ease;
+    transition-duration: 1.5s;
+    margin-left: -1%;
+    ;
+}
+
+#slice2 {
+    position: absolute;
+    width: 15%;
+    top: 10%;
+    left: 34%;
+    z-index: 1;
+    transition: all 0.5s ease;
+    transition-duration: 1.5s;
+    ;
+
+}
+
+#oranges {
+    position: absolute;
+    width: 20%;
+    z-index: 3;
+    top: 55%;
+    right: 30%;
+    transition: all 0.5s ease;
+    transition-duration: 1.5s;
+    transform: initial;
+
+}
+
+.one h1 {
+    position: absolute;
+    font-size: 350px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(224, 218, 212);
+}
+
+.two {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+
+#leaf3 {
+    width: 10%;
+    position: absolute;
+    transform: rotate(25deg);
+    top: 14%;
+    left: 10%;
+    transition: all 0.5s ease;
+    transition-duration: 1.5s;
+
+}
+
+
+
+#leaf3_1 {
+    width: 10%;
+    position: absolute;
+    transform: rotate(25deg);
+    bottom: 0%;
+    right: 10%;
+    transition: all 0.5s ease;
+    transition-duration: 0.5s;
+}
+
+.ltf-two,
+.rht-two {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+    height: 100vh;
+    background-color: rgb(40, 21, 8);
+    gap: 5vh;
+}
+
+.ltf-two svg {
+    width: 70%;
+    transform: rotate(50deg);
+    margin-top: 50vh;
+
+}
+
+.two {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.rht-two h1 {
+    color: white;
+    font-size: 5vw;
+}
+
+.rht-two p {
+    font-size: 1vw;
+    color: #fff;
+
+}
+
+.three {
+    width: 100vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5vw;
+    height: 100vh;
+    background: linear-gradient(150deg, rgb(234, 180, 4), rgb(255, 77, 0));
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2vh;
+    background-color: white;
+    width: 20vw;
+    height: 50vh;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.card h1 {
+
+    justify-content: center;
+    text-align: center;
+    font-size: 2.5vw;
+    margin-top: 30vh;
+}
+
+.card button {
+    padding: 10px;
+    width: 8vw;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.sbutton {
+    background-color: green;
+}
+
+.fbutton {
+    background-color: orange;
+}
+
+.cbutton {
+    background-color: red;
+}
+
+.card img {
+    position: absolute;
+    width: 24vw;
+    margin-top: -20vh;
+}
+
+#sprite {
+    width: 42vw;
+    margin-top: -20vh;
+}
+
+/* responsive */
+/* Media Queries for Tablets */
+@media (max-width: 1024px) {
+    #Fanta {
+        width: 35%;
+        top: 8%;
+    }
+
+    #slice2 {
+        width: 12%;
+        top: 12%;
+        left: 32%;
+    }
+
+    #oranges {
+        width: 18%;
+        top: 50%;
+        right: 25%;
+    }
+
+    #leaf3,
+    #leaf3_1 {
+        width: 8%;
+    }
+
+    .one h1 {
+        font-size: 12vw;
+    }
+
+    .rht-two h1 {
+        font-size: 6vw;
+    }
+
+    .rht-two p {
+        font-size: 1.2vw;
+    }
+
+    .card {
+        width: 25vw;
+        height: 45vh;
+    }
+
+    .card h1 {
+        font-size: 3vw;
+        margin-top: 25vh;
+    }
+
+    .card img {
+        width: 20vw;
+        margin-top: -15vh;
+    }
+
+    #sprite {
+        width: 35vw;
+        margin-top: -15vh;
+    }
+}
+
+/* Media Queries for Mobile */
+@media (max-width: 768px) {
+    #Fanta {
+        width: 46%;
+        top: 35%;
+        left: 26%;
+    }
+
+    #slice2 {
+        width: 18%;
+        top: 28%;
+        left: 34%;
+    }
+
+    #oranges {
+        width: 19%;
+        top: 51%;
+        right: 34%;
+    }
+
+    #leaf3,
+    #leaf3_1 {
+        width: 12%;
+    }
+
+    .one h1 {
+        font-size: 26vw;
+    }
+
+    .rht-two h1 {
+        font-size: 7vw;
+    }
+
+    .rht-two p {
+        font-size: 2vw;
+    }
+
+    .card {
+        width: 50vw;
+        height: 40vh;
+    }
+
+    .card h1 {
+        font-size: 4vw;
+        margin-top: 20vh;
+    }
+
+    .card img {
+        width: 40vw;
+        margin-top: -12vh;
+    }
+
+    #sprite {
+        width: 40vw;
+        margin-top: -12vh;
+    }
+}
+
+/* Media Queries for Small Mobile */
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 2vw;
+    }
+
+    .cntr-nav {
+        gap: 2vw;
+    }
+
+    .one h1 {
+        font-size: 18vw;
+    }
+
+    #Fanta {
+        width: 60%;
+        top: 12%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    #slice2 {
+        width: 20%;
+        top: 18%;
+        left: 28%;
+    }
+
+    #oranges {
+        width: 25%;
+        top: 45%;
+        right: 15%;
+    }
+
+    #leaf3,
+    #leaf3_1 {
+        width: 12%;
+    }
+
+    .rht-two h1 {
+        font-size: 8vw;
+    }
+
+    .rht-two p {
+        font-size: 3vw;
+    }
+
+    .card {
+        width: 70vw;
+        height: 35vh;
+    }
+
+    .card h1 {
+        font-size: 5vw;
+        margin-top: 15vh;
+    }
+
+    .card img {
+        width: 60%;
+        margin-top: -10vh;
+    }
+
+    #sprite {
+        width: 50%;
+        margin-top: -10vh;
+    }
+}
